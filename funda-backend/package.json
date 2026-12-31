@@ -5,10 +5,10 @@
   "main": "server.js",
   "scripts": {
     "client-install": "npm install --prefix client",
-    "start": "node init && node server.js $PORT",
+    "start": "node server.js $PORT",
     "server": "nodemon --inspect server.js",
     "client": "npm start --prefix client",
-    "dev": "node init && concurrently \"npm run server\" \"npm run client\"",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
     "setup": "npm install && npm install --prefix client"
   },
   "author": "",
